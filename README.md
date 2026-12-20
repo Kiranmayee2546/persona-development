@@ -64,4 +64,7 @@ Google Forms, VS Code, GitHub
 K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
-Intern ID-CIS1303
+Intern ID - CIS1303
+No.of weeks - 4 weeks (14 Dec 2026 to 11 Jan 2027)
+Project name - user persona development
+project scope - Research and create two user personas for SpendWise, a student money-tracking app. The scope covers a Google Forms survey of 11 college students, analysis of the answers, two persona cards, a presentation and a final report.
